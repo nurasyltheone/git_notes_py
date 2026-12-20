@@ -5,6 +5,8 @@ import pathlib
 from datetime import datetime, timedelta
 import time
 import threading
+import hashlib
+import fcntl
 import tkinter as tk
 from tkinter import font
 
@@ -170,6 +172,14 @@ def save_leave(event):
 
 
 if repo:
+    lock_path = f'/tmp/build-notebook-{hashlib.md5(repo.workdir.encode()).hexdigest()}.lock'
+    lock_file = open(lock_path, "w")
+    try:
+        fcntl.flock(lock_file, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print('already open for this project')
+        raise SystemExit
+
     threading.Thread(target=watch, daemon=True).start()
 
     root = tk.Tk()

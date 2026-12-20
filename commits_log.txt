@@ -9,3 +9,31 @@
 2026-12-20 17:50:58 [note] Aha notes are not seen, gotta fix it 
 2026-12-20 17:54:00 [note] The problem with the tet was that its color matched the background color, the problem is fixed 
 2026-12-20 17:54:16 [note] I think I can push this tkinter version already 
+2026-12-20 17:54:49 "better main script + tkinter version" 
+2026-12-20 17:55:08 [note] Wow this one really does work 
+2026-12-20 17:55:47 [note] Now i need to build the rumps version 
+2026-12-20 18:01:00 [note] Changed my mind about the rumps version 
+2026-12-20 18:02:40 [note] Rumps has a good thing, a notification and comfortable use, but I want something that looks more like an actual app where I write something and git commits appear by themselves 
+2026-12-20 18:03:42 [note] I will find the use for rumps' functions another time, maybe without rumps library itself 
+2026-12-20 18:04:45 [note] I dont want to settle to ready solutions that do not match my vision( I am sure they wont ), so I will find a way to build that tool myself 
+2026-12-20 18:07:27 [note] i will try to get more specific at what i am trying to build 
+2026-12-20 18:08:32 [note] so, the tool i am building has to be displayed like a usual document app like Word or something 
+2026-12-20 18:09:05 [note] yet I dont want to use Word as a base, it is too official and feels boring and even lazy work 
+2026-12-20 18:11:29 [note] Actually, I already have what I need 
+2026-12-20 18:11:35 [note] here in Tkinter version 
+2026-12-20 18:11:57 [note] I will just make it more beautiful 
+2026-12-20 18:12:23 [note] let the design begin 
+2026-12-20 18:14:13 [note] decreasing font size and changing colors will already do much of the work 
+2026-12-20 18:18:50 [note] i wont write small changes like changing fonts for commits and notes 
+2026-12-20 18:21:21 [note] got some help from the claude with the general design 
+2026-12-20 18:23:12 [note] checking the new design 
+2026-12-20 18:25:46 [note] with the help of claude i added new functions like counting the notes and commits 
+2026-12-20 18:26:25 [note] soon will add shortcuts 
+2026-12-20 18:26:53 [note] ngl it really did open my eyes on everything i could still add to this simple application 
+2026-12-20 18:37:37 [note] I ll try to do some checks in other test projects 
+2026-12-20 18:40:31 [note] i'll add the thing with a keyword 'note' for any upcoming projects 
+2026-12-20 18:50:51 [note] YES!!! it works 
+2026-12-20 18:52:05 [note] spent a lot of time trying to understand why zshrc command that i added did not show anything 
+2026-12-20 18:52:19 [note] the problem was in version of python and in old venv 
+2026-12-20 18:55:37 [note] well i think that is the end of it 
+2026-12-20 18:56:06 [note] ill ask claude to make a readme for this repo, so my friends could use it too 

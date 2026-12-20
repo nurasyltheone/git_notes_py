@@ -37,3 +37,14 @@
 2026-12-20 18:52:19 [note] the problem was in version of python and in old venv 
 2026-12-20 18:55:37 [note] well i think that is the end of it 
 2026-12-20 18:56:06 [note] ill ask claude to make a readme for this repo, so my friends could use it too 
+2026-12-20 18:58:54 "final commit" 
+2026-12-20 19:01:41 [note] I'll change the readme a little bit, the roadmap thing isnt needed at all 
+2026-12-20 19:03:45 "updated README" 
+2026-12-20 19:03:45 "updated README" 
+2026-12-20 19:05:59 [note] Oh another issue found 
+2026-12-20 19:06:21 [note] i had notebook opened twice and the commit happened twice 
+2026-12-20 19:07:51 [note] found the solution online 
+2026-12-20 19:08:44 "solved pid-file problem" 
+2026-12-20 19:08:44 "solved pid-file problem" 
+2026-12-20 19:09:29 [note] okay did not close the second notebook window this time 
+2026-12-20 19:09:35 [note] now ill try again 

@@ -48,3 +48,6 @@
 2026-12-20 19:08:44 "solved pid-file problem" 
 2026-12-20 19:09:29 [note] okay did not close the second notebook window this time 
 2026-12-20 19:09:35 [note] now ill try again 
+2026-12-20 19:10:22 "test #1" 
+2026-12-20 19:10:47 [note] okay 
+2026-12-20 19:10:53 [note] now again 

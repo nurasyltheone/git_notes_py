@@ -109,9 +109,3 @@ To keep notes private in a project, add `commits_log.txt` to its `.gitignore`.
 - Needs a git repository with **at least one commit** (`git init` alone isn't enough — `HEAD` doesn't exist until the first commit)
 - Only the commit at `HEAD` is compared, so if several commits are made within one second, only the latest is logged
 - Notes typed on several lines are saved as one line
-
-## Roadmap
-
-- [ ] Menu bar version (rumps)
-- [ ] Package as a `.app` with py2app
-- [ ] Rewrite in Rust

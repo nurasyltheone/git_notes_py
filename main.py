@@ -17,6 +17,11 @@ if repo:
     repo = pygit2.Repository(os.getcwd())
     last_seen_commit = repo.head.peel(pygit2.Commit)
     last_seen_commit_id = str(last_seen_commit.id)
+    if not log_file.is_file():
+        with open("commits_log.txt", "a", encoding="utf-8") as file:
+            for commit in repo.walk(repo.head.target, SortMode.TIME | SortMode.REVERSE):
+                commit_time = datetime.fromtimestamp(commit.commit_time).strftime("%Y-%m-%d %H:%M:%S")
+                file.write(f"{commit_time} {commit.message} \n")
     while True:
         current_commit = repo.head.peel(pygit2.Commit)
         current_id = str(current_commit.id)

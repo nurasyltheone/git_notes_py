@@ -1,17 +1,26 @@
-from pygit2 import Repository, discover_repository
+import pygit2
 from pygit2.enums import SortMode
 import os
+import pathlib
+
+log_file = pathlib.Path('commits_log.txt')
 
 branch = input('write the branch ( default one is "main" ): ')
 if not branch or branch == 0:
     branch = "main"
 
-repo = discover_repository(os.getcwd())
+repo = pygit2.discover_repository(os.getcwd())
 
 if repo:
-    repo = Repository(os.getcwd())
-    repo = list(repo.walk(repo.head.target, SortMode.TIME))
-    last_seen_commit = repo[0].message
-    print(last_seen_commit)
+    repo = pygit2.Repository(os.getcwd())
+    last_seen_commit = repo.head.peel(pygit2.Commit)
+    last_seen_commit_id = str(last_seen_commit.id)
+    while True:
+        current_commit = repo.head.peel(pygit2.Commit)
+        current_id = str(current_commit.id)
+        with open("commits_log.txt", "a", encoding="utf-8") as file:
+            file.write(f"{current_commit.commit_time} {current_commit} \n")
+
+
 else:
     print('repository not found')

@@ -2,6 +2,8 @@ import pygit2
 from pygit2.enums import SortMode
 import os
 import pathlib
+from datetime import datetime
+import time
 
 log_file = pathlib.Path('commits_log.txt')
 
@@ -18,8 +20,13 @@ if repo:
     while True:
         current_commit = repo.head.peel(pygit2.Commit)
         current_id = str(current_commit.id)
-        with open("commits_log.txt", "a", encoding="utf-8") as file:
-            file.write(f"{current_commit.commit_time} {current_commit} \n")
+        if current_id != last_seen_commit_id:
+            with open("commits_log.txt", "a", encoding="utf-8") as file:
+                commit_time = datetime.fromtimestamp(current_commit.commit_time).strftime("%Y-%m-%d %H:%M:%S")
+                file.write(f"{commit_time} {current_commit.message} \n")
+            last_seen_commit_id = current_id
+            last_seen_commit = current_commit
+        
 
 
 else:

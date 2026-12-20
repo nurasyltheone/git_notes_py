@@ -51,3 +51,8 @@
 2026-12-20 19:10:22 "test #1" 
 2026-12-20 19:10:47 [note] okay 
 2026-12-20 19:10:53 [note] now again 
+2026-12-20 19:11:16 "test #2" 
+2026-12-20 19:11:16 "test #2" 
+2026-12-20 19:12:59 [note] it seems like the old version is still runing somewhere 
+2026-12-20 19:14:01 [note] now it works like it should 
+2026-12-20 19:15:18 [note] ill make a final commit again 

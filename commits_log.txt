@@ -1,12 +1,11 @@
-2026-12-20 16:06:23 start
- 
-2026-12-20 16:39:28 test_commit
- 
-2026-12-20 16:58:15 another test
- 
-2026-12-20 17:07:04 #3 test
- 
-2026-12-20 17:07:57 #4 test
- 
-2026-12-20 17:09:41 commit_log works perfectly
- 
+2026-12-20 16:06:23 "start" 
+2026-12-20 16:39:28 "test_commit" 
+2026-12-20 16:58:15 "another test" 
+2026-12-20 17:07:04 "#3 test" 
+2026-12-20 17:07:57 "#4 test" 
+2026-12-20 17:09:41 "commit_log works perfectly" 
+2026-12-20 17:22:07 "better commits_log" 
+2026-12-20 17:50:21 [note] Here is the first note 
+2026-12-20 17:50:58 [note] Aha notes are not seen, gotta fix it 
+2026-12-20 17:54:00 [note] The problem with the tet was that its color matched the background color, the problem is fixed 
+2026-12-20 17:54:16 [note] I think I can push this tkinter version already 
